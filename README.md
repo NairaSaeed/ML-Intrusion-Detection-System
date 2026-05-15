@@ -48,23 +48,22 @@ The main objectives of this project are:
 * Evaluate performance using accuracy, precision, recall, F1-score, ROC-AUC, and confusion matrices.
 * Export the trained Random Forest model, scaler, and selected features for reuse.
 
-\---
+---
 
 ## Dataset
 
-This project uses the **CIC-DDoS2019** dataset from the Canadian Institute for Cybersecurity. The dataset contains network traffic flow records representing benign traffic and multiple DDoS attack types.
+This project uses the **CIC-DDoS2019 Dataset** from the **Canadian Institute for Cybersecurity (CIC)**.
 
-In this project, the original multi-class labels are converted into a binary classification task:
+Dataset source:
 
-|Original Traffic Type|Binary Label|
-|-|-|
-|BENIGN|Benign|
-|DDoS attack classes|Attack|
+[CIC-DDoS2019 Dataset — Canadian Institute for Cybersecurity](https://www.unb.ca/cic/datasets/ddos-2019.html)
 
-The dataset contains hundreds of thousands of network flow records and many traffic features generated using CICFlowMeter.
+The dataset contains benign and DDoS attack traffic, including CSV flow-based features extracted using CICFlowMeter. These features are used to train and evaluate the machine learning-based intrusion detection model.
 
-\---
+After downloading the dataset, place the CSV file in the project dataset folder, for example:
 
+```text
+Dataset/cicddos2019_dataset.csv
 ## Repository Structure
 
 ```text
